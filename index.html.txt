@@ -1,0 +1,22 @@
+<div class="container">
+  <h2>Kalkulator Harga TikTok Shop</h2>
+
+  <label>HPP (Rp)</label>
+  <input type="number" id="hpp" placeholder="Contoh: 14000">
+
+  <label>Admin (%)</label>
+  <input type="number" id="admin" placeholder="Contoh: 10">
+
+  <label>Affiliate (%)</label>
+  <input type="number" id="affiliate" placeholder="Contoh: 10">
+
+  <label>Ads (%)</label>
+  <input type="number" id="ads" placeholder="Contoh: 20">
+
+  <label>Target Profit (%)</label>
+  <input type="number" id="profit" placeholder="Contoh: 20">
+
+  <button onclick="hitung()">Hitung</button>
+
+  <div id="hasil"></div>
+</div>
